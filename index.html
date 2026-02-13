@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Ahmad Asmuri</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-black text-white scroll-smooth">
+
+    <!-- Header -->
+    <header class="flex justify-between items-center p-6 bg-gray-900 shadow-lg fixed w-full z-50">
+        <div class="flex items-center gap-4">
+            <div class="logo"></div>
+            <h1 class="text-xl font-bold text-blue-400">Ahmad Asmuri Portfolio</h1>
+        </div>
+
+        <nav class="flex gap-4">
+            <a class="nav-link" href="#home-page">Home</a>
+            <a class="nav-link" href="#our-profile-page">Profile</a>
+            <a class="nav-link" href="#portfolio-page">Portfolio</a>
+            <a class="nav-link" href="#message-us-page">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="pt-28">
+
+        <!-- HOME -->
+        <section id="home-page" class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+            <h2 class="text-4xl font-bold mb-4 text-blue-400" id="welcome-speech">
+                Welcome to My Portfolio
+            </h2>
+            <p class="text-gray-300 max-w-xl">
+                Saya adalah developer yang fokus pada Web Development, GIS, dan Teknologi Digital.
+            </p>
+            <button class="mt-6 px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-lg transition">
+                View My Work
+            </button>
+        </section>
+
+        <!-- PROFILE -->
+        <section id="our-profile-page"
+            class="min-h-screen flex flex-col justify-center items-center bg-gray-950 text-center px-6">
+            <h2 class="text-3xl font-bold text-blue-400 mb-4">About Me</h2>
+            <p class="text-gray-400 max-w-2xl">
+                Saya Ahmad Asmuri Haruna, pemuda berdarah Bugis kelahiran Abepura, 1 November
+                2003, yang kini telah menyelesaikan studi S1 Perencanaan Wilayah dan Kota di
+                Universitas Cenderawasih dengan IPK 3,71 (Sangat Memuaskan). yang berkomitmen
+                pada pengembangan wilayah berkelanjutan dan perencanaan kota berbasis data. Saya
+                terbiasa bekerja dari tahap survei, observasi lapangan, hingga pengolahan data
+                geospasial dengan GIS (ArcGIS/QGIS), pemetaan drone, serta penggunaan GPS
+                Garmin untuk memastikan analisis tata ruang lebih akurat dan dapat
+                dipertanggungjawabkan.
+            </p>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section id="portfolio-page" class="min-h-screen flex flex-col justify-center items-center px-6">
+            <h2 class="text-3xl font-bold text-blue-400 mb-10">My Projects</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="card">
+                    <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+                    <p class="text-gray-400">Membuat website modern menggunakan HTML, CSS, Tailwind, dan JavaScript.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-xl font-semibold mb-2">GIS Mapping</h3>
+                    <p class="text-gray-400">Pemetaan menggunakan QGIS & Google Earth Engine.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-xl font-semibold mb-2">Drone Mapping</h3>
+                    <p class="text-gray-400">Pengolahan data drone untuk pemetaan wilayah.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="message-us-page" class="min-h-screen flex flex-col justify-center items-center bg-gray-950 px-6">
+            <h2 class="text-3xl font-bold text-blue-400 mb-6">Contact Me</h2>
+
+            <form class="w-full max-w-lg bg-gray-900 p-8 rounded-xl shadow-xl">
+                <div class="mb-4">
+                    <input class="input-dark" type="text" placeholder="Your Name" required>
+                </div>
+
+                <div class="mb-4">
+                    <input class="input-dark" type="email" placeholder="Your Email" required>
+                </div>
+
+                <div class="mb-4">
+                    <textarea class="input-dark" rows="4" placeholder="Your Message" required></textarea>
+                </div>
+
+                <button class="w-full py-3 bg-blue-500 hover:bg-blue-600 rounded-lg transition">
+                    Send Message
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-center p-6 text-gray-500">
+        © 2026 Yama Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
